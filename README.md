@@ -1,2 +1,2 @@
-# Projeto-For-a-Bruta
+# Projeto-Força-Bruta
 Configuração em Ambiente
